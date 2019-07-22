@@ -1,0 +1,4 @@
+```
+git push && yarn deploy
+```
+
